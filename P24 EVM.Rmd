@@ -1,0 +1,24 @@
+---
+title: "EMELY, VALERIA Y MONSE P24"
+author: "EVM"
+date: "2026-12-04"
+output:
+  pdf_document: default
+  html_document: default
+---
+```{r}
+# Número de alumnos que asistieron cada día
+
+asistencia <- c(Lunes = 28, Martes = NA, Miércoles = 0, Jueves = 30, Viernes = NA)
+
+
+# ¿Qué días faltó registrar la asistencia?
+
+names(asistencia)[is.na(asistencia)]
+
+
+# ¿Cuántos días están pendientes?
+
+sum(is.na(asistencia))
+```
+
